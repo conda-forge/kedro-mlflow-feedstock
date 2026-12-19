@@ -1,13 +1,13 @@
 {% set name = "kedro-mlflow" %}
-{% set version = "2.0.2" %}
+{% set version = "3.0.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/kedro_mlflow-{{ version }}.tar.gz
-  sha256: 2cc977a8915fd6feea1cabd3d3f53521837f5d5bf42c9b18d22c21292b832476
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/kedro_mlflow-{{ version }}.tar.gz
+  sha256: 42bb65139a1f9d6922423df18217c0678dcfb31662e91e60dbfdc816ecd40a04
 
 build:
   noarch: python
